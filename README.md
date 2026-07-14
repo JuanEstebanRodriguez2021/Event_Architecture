@@ -33,28 +33,6 @@ After completing this lab you will be able to:
 
 ---
 
-# System Architecture
-
-```
-
-Client Request
-│
-▼
-Producer Service
-│
-▼
-Redis Stream
-(banco.transferencias)
-│
-├──────────────► Fraud Service
-│
-├──────────────► Notification Service
-│
-└──────────────► Audit Service
-
-```
-
----
 
 # Technologies
 
